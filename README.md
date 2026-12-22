@@ -6,7 +6,7 @@ ECE / Robotics student focusing on Robot Manipulation, Teleoperation, Computer V
 
 ### 🛠️ Tech Stack & Skills
 - **Languages:** Python
-- **Robotics & Simulation:** MuJoC, ROS 
+- **Robotics & Simulation:** MuJoCo, ROS2
 - **Control & Learning:** Reactive Control, Teleoperation, Inverse Kinematics, Behavior Cloning, Reinforcement Learning (SAC), LQR, MPC
 - **Computer Vision:** Feature Extraction (CNNs), Image Preprocessing, Camera-in-the-Loop Control
 - **Developer Tools:** Git, GitHub Desktop, Windows, WSL
